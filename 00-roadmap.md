@@ -1,105 +1,100 @@
 ---
 title: Roadmap
 ---
-
 # ML Playbook: Roadmap
 
 **Цель:** подготовиться к стажировке ML-инженера / Data Scientist, а также к вакансиям уровня «стажёр Python / AI-разработчик» (backend + LLM, RAG, агенты).
+
 **Формат:** каждая глава пишется по шаблону `templates/chapter.md`. Когда глава готова, в её шапке `status: done`, а здесь ставится галочка.
 
 **Порядок:** номер папки соответствует рекомендуемой очерёдности изучения.
 
 ## Этапы
 
-### 1. Python и инструменты → [01-python-tools](01-python-tools/)
-- [x] Python: структуры данных и базовые типы → [глава](01-python-tools/data-structures.md)
-- [ ] Python: операторы и выражения
-- [ ] Python: функции (аргументы, значения по умолчанию, область видимости)
-- [ ] Python: итераторы и генераторы
-- [ ] Python: декораторы
-- [ ] Python: ООП
-- [ ] Python: типизация
-- [ ] Асинхронное программирование: asyncio, async/await
-- [ ] Тестирование и качество кода: pytest, код-ревью
-- [ ] SQL: SELECT, JOIN, GROUP BY, оконные функции, индексы
+### 1. Python and Tools → `01-python-tools`
+- [ ] Python: Data Structures and Basic Types → [data-structures](01-python-tools/data-structures.md)
+- [ ] Python: Operators and Expressions
+- [ ] Python: Functions (arguments, default values, scope)
+- [ ] Python: Iterators and Generators
+- [ ] Python: Decorators
+- [ ] Python: OOP
+- [ ] Python: Type Hints
+- [ ] Asynchronous Programming: asyncio, async/await
+- [ ] Testing and Code Quality: pytest, code review
+- [ ] SQL: SELECT, JOIN, GROUP BY, window functions, indexes
 - [ ] NumPy
 - [ ] Pandas
 - [ ] Matplotlib / Seaborn
-- [ ] scikit-learn: пайплайны, кросс-валидация
+- [ ] scikit-learn: pipelines, cross-validation
 
-### 2. Backend и MLOps (основы) → [02-mlops-basics](02-mlops-basics/)
-- [ ] Git, окружения, воспроизводимость
-- [ ] REST API и клиент-серверная архитектура: HTTP, методы, статусы, JSON
-- [ ] FastAPI: маршруты, Pydantic, асинхронные эндпоинты
-- [ ] Работа с БД из Python, интеграция с внешними API
-- [ ] Эксперименты и трекинг (MLflow или аналог)
-- [ ] Деплой модели: Docker
+### 2. Backend and MLOps → `02-mlops-basics`
+- [ ] Git, environments, reproducibility
+- [ ] REST API and Client-Server Architecture: HTTP, methods, status codes, JSON
+- [ ] FastAPI: routes, Pydantic, asynchronous endpoints
+- [ ] Working with Databases from Python, external API integration
+- [ ] Experiments and Tracking (MLflow or equivalent)
+- [ ] Model Deployment: Docker
 
-### 3. Математика → [03-math](03-math/)
-- [ ] Линейная алгебра: векторы, матрицы, собственные значения, SVD
-- [ ] Матанализ: производные, градиент, цепное правило
-- [ ] Теория вероятностей: распределения, условная вероятность, Байес
-- [ ] Статистика: оценки, доверительные интервалы, проверка гипотез
+### 3. Mathematics → `03-math`
+- [ ] Linear Algebra: vectors, matrices, eigenvalues, SVD
+- [ ] Calculus: derivatives, gradient, chain rule
+- [ ] Probability Theory: distributions, conditional probability, Bayes
+- [ ] Statistics: estimators, confidence intervals, hypothesis testing
 
-### 4. Классический ML → [04-classical-ml](04-classical-ml/)
-- [ ] Линейная и логистическая регрессия
-- [ ] Метрики качества (accuracy, precision/recall, ROC-AUC, MSE и др.)
-- [ ] Переобучение, регуляризация, bias-variance
-- [ ] Деревья, случайный лес
-- [ ] Градиентный бустинг
-- [ ] Кластеризация, понижение размерности (PCA)
-- [ ] Feature engineering
+### 4. Classical ML → `04-classical-ml`
+- [ ] Linear and Logistic Regression
+- [ ] Evaluation Metrics (accuracy, precision/recall, ROC-AUC, MSE, etc.)
+- [ ] Overfitting, Regularization, Bias-Variance
+- [ ] Decision Trees, Random Forest
+- [ ] Gradient Boosting
+- [ ] Clustering, Dimensionality Reduction (PCA)
+- [ ] Feature Engineering
 
-### 5. Глубокое обучение → [05-deep-learning](05-deep-learning/)
-- [ ] Перцептрон, backpropagation
-- [ ] Оптимизаторы (SGD, Adam)
-- [ ] Регуляризация в нейросетях (dropout, batch norm)
+### 5. Deep Learning → `05-deep-learning`
+- [ ] Perceptron, Backpropagation
+- [ ] Optimizers (SGD, Adam)
+- [ ] Regularization in Neural Networks (dropout, batch norm)
 - [ ] PyTorch
 - [ ] CNN
 - [ ] RNN / LSTM
-- [ ] Attention и Transformer
+- [ ] Attention and Transformer
 
-### 6. NLP и CV → [06-nlp-cv](06-nlp-cv/)
-- [ ] Эмбеддинги, токенизация
-- [ ] Классификация текста
-- [ ] Работа с изображениями, transfer learning
+### 6. NLP and CV → `06-nlp-cv`
+- [ ] Embeddings, Tokenization
+- [ ] Text Classification
+- [ ] Working with Images, Transfer Learning
 
-### 7. LLM и AI-агенты → [07-llm-agents](07-llm-agents/)
-- [ ] Как работают LLM: токены, контекстное окно, параметры генерации (temperature, top-p)
-- [ ] Работа с LLM через API: формат запросов, потоковый вывод, лимиты
-- [ ] Prompt engineering: инструкции, few-shot, структурированный вывод (JSON)
-- [ ] Эмбеддинги и векторные базы данных
-- [ ] RAG (Retrieval-Augmented Generation): chunking, поиск, reranking, сборка контекста
-- [ ] Tool use / function calling и AI-агенты: планирование, цикл «рассуждение → действие»
-- [ ] Фреймворки для LLM: LangChain, LlamaIndex
-- [ ] Оценка LLM-систем: метрики качества RAG, отладка промптов и пайплайнов
+### 7. LLMs and AI Agents → `07-llm-agents`
+- [ ] How LLMs Work: tokens, context window, generation parameters (temperature, top-p)
+- [ ] Working with LLMs via API: request format, streaming output, rate limits
+- [ ] Prompt Engineering: instructions, few-shot, structured output (JSON)
+- [ ] Embeddings and Vector Databases
+- [ ] RAG (Retrieval-Augmented Generation): chunking, search, reranking, context assembly
+- [ ] Tool Use / Function Calling and AI Agents: planning, "reasoning → action" loop
+- [ ] LLM Frameworks: LangChain, LlamaIndex
+- [ ] Evaluating LLM Systems: RAG quality metrics, debugging prompts and pipelines
 
-### 8. Подготовка к собеседованиям → [08-interview](08-interview/)
-- [ ] Теоретические вопросы по ML
-- [ ] Задачи по Python и SQL
-- [ ] Алгоритмы и структуры данных (базовый уровень)
-- [ ] Разбор ML-кейсов
+### 8. Interview Preparation → `08-interview`
+- [ ] Theoretical ML Questions
+- [ ] Python and SQL Coding Problems
+- [ ] Algorithms and Data Structures (basic level)
+- [ ] ML Case Studies
 
-## Практика
+## Practice
+- [ ] First project: end-to-end on tabular data
+- [ ] Second project: neural networks (NLP or CV)
+- [ ] Third project: RAG assistant or AI agent with FastAPI and tests
+- [ ] Set up repositories and resume
 
-- [ ] Первый проект: end-to-end на табличных данных
-- [ ] Второй проект: нейросети (NLP или CV)
-- [ ] Третий проект: RAG-ассистент или AI-агент с API на FastAPI и тестами
-- [ ] Участие в соревновании на Kaggle или хакатоне
-- [ ] Оформить репозитории и резюме
+## Tags
+Tags go in the chapter header: `tags: [theory, practice]`. Without `#`, hyphen-separated words.
 
-## Теги
+**Content Type**
+- `theory`: ideas, math, explanations
+- `practice`: code, experiments, notebooks
+- `interview`: interview questions and problems
 
-Теги пишутся в шапке главы: `tags: [theory, practice]`. Без `#`, слова через дефис.
-
-**Тип содержимого**
-- `theory`: идеи, математика, объяснения
-- `practice`: код, эксперименты, ноутбуки
-- `interview`: вопросы и задачи для собеседований
-
-**Сквозные темы** (добавляются по мере необходимости)
+**Cross-cutting Topics (added as needed)**
 - `optimization`, `metrics`, `regularization`, `probability`, `evaluation`
 
-## Заметки
-
-<!-- Что поменять в плане, на чём застрял, что добавить. -->
+## Notes
