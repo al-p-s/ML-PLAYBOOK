@@ -1,0 +1,39 @@
+<svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif">
+  <defs>
+    <marker id="es-arrow" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6ea8fe"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="340" rx="16" fill="#232426" stroke="#3a3c40"/>
+  <text x="28" y="36" font-size="16" font-weight="600" fill="#e8e8e8">Выражение и инструкция</text>
+  <text x="28" y="58" font-size="13" fill="#9a9fa6">Выражение даёт значение, инструкция его не даёт</text>
+
+  <rect x="28" y="76" width="340" height="120" rx="10" fill="#1f3350" stroke="#6ea8fe"/>
+  <text x="46" y="102" font-size="14" font-weight="600" fill="#cfe2ff">Выражение (expression)</text>
+  <text x="46" y="126" font-size="13" fill="#cfe2ff">5    x + 1    len(s)    x.sort()</text>
+  <text x="46" y="148" font-size="13" fill="#cfe2ff">(n := 5) тоже выражение</text>
+  <text x="46" y="170" font-size="13" fill="#cfe2ff">всегда даёт значение, годится в print()</text>
+
+  <rect x="392" y="76" width="340" height="120" rx="10" fill="#34363a" stroke="#8a8f98"/>
+  <text x="410" y="102" font-size="14" font-weight="600" fill="#a9aeb5">Инструкция (statement)</text>
+  <text x="410" y="126" font-size="13" fill="#a9aeb5">x = 5    if ...:    def f(): ...</text>
+  <text x="410" y="148" font-size="13" fill="#a9aeb5">выполняется, но значения не даёт</text>
+  <text x="410" y="170" font-size="13" fill="#a9aeb5">print(x = 5) → SyntaxError</text>
+
+  <rect x="28" y="216" width="210" height="70" rx="10" fill="#4a3320" stroke="#f0a35e"/>
+  <text x="133" y="244" font-size="14" font-weight="600" fill="#ffe2c4" text-anchor="middle">x.sort()</text>
+  <text x="133" y="266" font-size="13" fill="#ffe2c4" text-anchor="middle">меняет список на месте</text>
+
+  <rect x="275" y="216" width="210" height="70" rx="10" fill="#1f3350" stroke="#6ea8fe"/>
+  <text x="380" y="244" font-size="14" font-weight="600" fill="#cfe2ff" text-anchor="middle">s = x.sort()</text>
+  <text x="380" y="266" font-size="13" fill="#cfe2ff" text-anchor="middle">(возвращает None)</text>
+
+  <rect x="522" y="216" width="210" height="70" rx="10" fill="#4a2424" stroke="#ef6f6c"/>
+  <text x="627" y="244" font-size="14" font-weight="600" fill="#ffd0ce" text-anchor="middle">s == None</text>
+  <text x="627" y="266" font-size="13" fill="#ffd0ce" text-anchor="middle">(при s[0] дальше в коде: TypeError)</text>
+
+  <line x1="238" y1="251" x2="273" y2="251" stroke="#6ea8fe" stroke-width="2" marker-end="url(#es-arrow)"/>
+  <line x1="485" y1="251" x2="520" y2="251" stroke="#6ea8fe" stroke-width="2" marker-end="url(#es-arrow)"/>
+
+  <text x="28" y="318" font-size="13" fill="#b8bcc2">ошибка всплывает на x[0], далеко от строки, где всё сломалось</text>
+</svg>
