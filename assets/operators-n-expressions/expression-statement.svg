@@ -25,12 +25,12 @@
   <text x="133" y="266" font-size="13" fill="#ffe2c4" text-anchor="middle">меняет список на месте</text>
 
   <rect x="275" y="216" width="210" height="70" rx="10" fill="#1f3350" stroke="#6ea8fe"/>
-  <text x="380" y="244" font-size="14" font-weight="600" fill="#cfe2ff" text-anchor="middle">возвращает None</text>
-  <text x="380" y="266" font-size="13" fill="#cfe2ff" text-anchor="middle">значение всё же есть</text>
+  <text x="380" y="244" font-size="14" font-weight="600" fill="#cfe2ff" text-anchor="middle">s = x.sort()</text>
+  <text x="380" y="266" font-size="13" fill="#cfe2ff" text-anchor="middle">(возвращает None)</text>
 
   <rect x="522" y="216" width="210" height="70" rx="10" fill="#4a2424" stroke="#ef6f6c"/>
-  <text x="627" y="244" font-size="14" font-weight="600" fill="#ffd0ce" text-anchor="middle">x = x.sort(): x это None</text>
-  <text x="627" y="266" font-size="13" fill="#ffd0ce" text-anchor="middle">x[0]: TypeError потом</text>
+  <text x="627" y="244" font-size="14" font-weight="600" fill="#ffd0ce" text-anchor="middle">s == None</text>
+  <text x="627" y="266" font-size="13" fill="#ffd0ce" text-anchor="middle">(при s[0] дальше в коде: TypeError)</text>
 
   <line x1="238" y1="251" x2="273" y2="251" stroke="#6ea8fe" stroke-width="2" marker-end="url(#es-arrow)"/>
   <line x1="485" y1="251" x2="520" y2="251" stroke="#6ea8fe" stroke-width="2" marker-end="url(#es-arrow)"/>
