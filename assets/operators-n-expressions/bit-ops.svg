@@ -1,0 +1,96 @@
+<svg viewBox="0 0 760 396" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif">
+  <rect x="0" y="0" width="760" height="396" rx="16" fill="#232426" stroke="#3a3c40"/>
+  <text x="28" y="36" font-size="16" font-weight="600" fill="#e8e8e8">Побитовые операции</text>
+  <text x="28" y="58" font-size="13" fill="#9a9fa6">слева: правила для пары бит, справа: x &amp; (x - 1) убирает младшую единицу</text>
+
+  <text x="28" y="84" font-size="14" font-weight="600" fill="#e8e8e8">5 = 0101, 3 = 0011</text>
+
+  <text x="40" y="123" font-size="14" fill="#e8e8e8">5</text>
+  <rect x="150" y="98" width="44" height="38" rx="6" fill="#34363a" stroke="#8a8f98"/>
+  <text x="172" y="123" font-size="16" fill="#a9aeb5" text-anchor="middle">0</text>
+  <rect x="200" y="98" width="44" height="38" rx="6" fill="#4a3320" stroke="#f0a35e"/>
+  <text x="222" y="123" font-size="16" fill="#ffe2c4" text-anchor="middle">1</text>
+  <rect x="250" y="98" width="44" height="38" rx="6" fill="#34363a" stroke="#8a8f98"/>
+  <text x="272" y="123" font-size="16" fill="#a9aeb5" text-anchor="middle">0</text>
+  <rect x="300" y="98" width="44" height="38" rx="6" fill="#4a3320" stroke="#f0a35e"/>
+  <text x="322" y="123" font-size="16" fill="#ffe2c4" text-anchor="middle">1</text>
+
+  <text x="40" y="173" font-size="14" fill="#e8e8e8">3</text>
+  <rect x="150" y="148" width="44" height="38" rx="6" fill="#34363a" stroke="#8a8f98"/>
+  <text x="172" y="173" font-size="16" fill="#a9aeb5" text-anchor="middle">0</text>
+  <rect x="200" y="148" width="44" height="38" rx="6" fill="#34363a" stroke="#8a8f98"/>
+  <text x="222" y="173" font-size="16" fill="#a9aeb5" text-anchor="middle">0</text>
+  <rect x="250" y="148" width="44" height="38" rx="6" fill="#4a3320" stroke="#f0a35e"/>
+  <text x="272" y="173" font-size="16" fill="#ffe2c4" text-anchor="middle">1</text>
+  <rect x="300" y="148" width="44" height="38" rx="6" fill="#4a3320" stroke="#f0a35e"/>
+  <text x="322" y="173" font-size="16" fill="#ffe2c4" text-anchor="middle">1</text>
+
+  <text x="40" y="223" font-size="14" fill="#e8e8e8">5 &amp; 3</text>
+  <rect x="150" y="198" width="44" height="38" rx="6" fill="#34363a" stroke="#8a8f98"/>
+  <text x="172" y="223" font-size="16" fill="#a9aeb5" text-anchor="middle">0</text>
+  <rect x="200" y="198" width="44" height="38" rx="6" fill="#34363a" stroke="#8a8f98"/>
+  <text x="222" y="223" font-size="16" fill="#a9aeb5" text-anchor="middle">0</text>
+  <rect x="250" y="198" width="44" height="38" rx="6" fill="#34363a" stroke="#8a8f98"/>
+  <text x="272" y="223" font-size="16" fill="#a9aeb5" text-anchor="middle">0</text>
+  <rect x="300" y="198" width="44" height="38" rx="6" fill="#1d3a2b" stroke="#6fcf97"/>
+  <text x="322" y="223" font-size="16" fill="#d5f5e3" text-anchor="middle">1</text>
+
+  <text x="40" y="273" font-size="14" fill="#e8e8e8">5 | 3</text>
+  <rect x="150" y="248" width="44" height="38" rx="6" fill="#34363a" stroke="#8a8f98"/>
+  <text x="172" y="273" font-size="16" fill="#a9aeb5" text-anchor="middle">0</text>
+  <rect x="200" y="248" width="44" height="38" rx="6" fill="#1d3a2b" stroke="#6fcf97"/>
+  <text x="222" y="273" font-size="16" fill="#d5f5e3" text-anchor="middle">1</text>
+  <rect x="250" y="248" width="44" height="38" rx="6" fill="#1d3a2b" stroke="#6fcf97"/>
+  <text x="272" y="273" font-size="16" fill="#d5f5e3" text-anchor="middle">1</text>
+  <rect x="300" y="248" width="44" height="38" rx="6" fill="#1d3a2b" stroke="#6fcf97"/>
+  <text x="322" y="273" font-size="16" fill="#d5f5e3" text-anchor="middle">1</text>
+
+  <text x="40" y="323" font-size="14" fill="#e8e8e8">5 ^ 3</text>
+  <rect x="150" y="298" width="44" height="38" rx="6" fill="#34363a" stroke="#8a8f98"/>
+  <text x="172" y="323" font-size="16" fill="#a9aeb5" text-anchor="middle">0</text>
+  <rect x="200" y="298" width="44" height="38" rx="6" fill="#1d3a2b" stroke="#6fcf97"/>
+  <text x="222" y="323" font-size="16" fill="#d5f5e3" text-anchor="middle">1</text>
+  <rect x="250" y="298" width="44" height="38" rx="6" fill="#1d3a2b" stroke="#6fcf97"/>
+  <text x="272" y="323" font-size="16" fill="#d5f5e3" text-anchor="middle">1</text>
+  <rect x="300" y="298" width="44" height="38" rx="6" fill="#34363a" stroke="#8a8f98"/>
+  <text x="322" y="323" font-size="16" fill="#a9aeb5" text-anchor="middle">0</text>
+
+  <text x="404" y="84" font-size="14" font-weight="600" fill="#e8e8e8">x = 12: x - 1 и x &amp; (x - 1)</text>
+
+  <text x="410" y="123" font-size="14" fill="#e8e8e8">12</text>
+  <rect x="530" y="98" width="44" height="38" rx="6" fill="#4a3320" stroke="#f0a35e"/>
+  <text x="552" y="123" font-size="16" fill="#ffe2c4" text-anchor="middle">1</text>
+  <rect x="580" y="98" width="44" height="38" rx="6" fill="#4a3320" stroke="#ef6f6c" stroke-width="3"/>
+  <text x="602" y="123" font-size="16" fill="#ffe2c4" text-anchor="middle">1</text>
+  <rect x="630" y="98" width="44" height="38" rx="6" fill="#34363a" stroke="#ef6f6c" stroke-width="3"/>
+  <text x="652" y="123" font-size="16" fill="#a9aeb5" text-anchor="middle">0</text>
+  <rect x="680" y="98" width="44" height="38" rx="6" fill="#34363a" stroke="#ef6f6c" stroke-width="3"/>
+  <text x="702" y="123" font-size="16" fill="#a9aeb5" text-anchor="middle">0</text>
+
+  <text x="410" y="173" font-size="14" fill="#e8e8e8">11</text>
+  <rect x="530" y="148" width="44" height="38" rx="6" fill="#4a3320" stroke="#f0a35e"/>
+  <text x="552" y="173" font-size="16" fill="#ffe2c4" text-anchor="middle">1</text>
+  <rect x="580" y="148" width="44" height="38" rx="6" fill="#34363a" stroke="#ef6f6c" stroke-width="3"/>
+  <text x="602" y="173" font-size="16" fill="#a9aeb5" text-anchor="middle">0</text>
+  <rect x="630" y="148" width="44" height="38" rx="6" fill="#4a3320" stroke="#ef6f6c" stroke-width="3"/>
+  <text x="652" y="173" font-size="16" fill="#ffe2c4" text-anchor="middle">1</text>
+  <rect x="680" y="148" width="44" height="38" rx="6" fill="#4a3320" stroke="#ef6f6c" stroke-width="3"/>
+  <text x="702" y="173" font-size="16" fill="#ffe2c4" text-anchor="middle">1</text>
+
+  <text x="410" y="223" font-size="14" fill="#e8e8e8">12 &amp; 11</text>
+  <rect x="530" y="198" width="44" height="38" rx="6" fill="#1d3a2b" stroke="#6fcf97"/>
+  <text x="552" y="223" font-size="16" fill="#d5f5e3" text-anchor="middle">1</text>
+  <rect x="580" y="198" width="44" height="38" rx="6" fill="#34363a" stroke="#8a8f98"/>
+  <text x="602" y="223" font-size="16" fill="#a9aeb5" text-anchor="middle">0</text>
+  <rect x="630" y="198" width="44" height="38" rx="6" fill="#34363a" stroke="#8a8f98"/>
+  <text x="652" y="223" font-size="16" fill="#a9aeb5" text-anchor="middle">0</text>
+  <rect x="680" y="198" width="44" height="38" rx="6" fill="#34363a" stroke="#8a8f98"/>
+  <text x="702" y="223" font-size="16" fill="#a9aeb5" text-anchor="middle">0</text>
+
+  <text x="410" y="268" font-size="13" fill="#ffd0ce">красная рамка: биты, которые меняет x - 1</text>
+  <text x="410" y="290" font-size="13" fill="#b8bcc2">младшая единица → 0, нули правее → 1</text>
+  <text x="410" y="312" font-size="13" fill="#b8bcc2">x &amp; (x - 1) убирает младшую единицу</text>
+  <text x="410" y="334" font-size="13" fill="#b8bcc2">x &amp; (x - 1) == 0 при x &gt; 0: степень двойки</text>
+
+  <text x="380" y="372" font-size="14" fill="#cfe2ff" text-anchor="middle">~x == -x - 1     x &lt;&lt; y == x * 2**y     x &gt;&gt; y == x // 2**y</text>
+</svg>

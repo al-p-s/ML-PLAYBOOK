@@ -1,0 +1,51 @@
+<svg viewBox="0 0 760 420" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif">
+  <defs>
+    <marker id="ao-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6fcf97"/>
+    </marker>
+    <marker id="ao-orange" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#f0a35e"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="420" rx="16" fill="#232426" stroke="#3a3c40"/>
+  <text x="28" y="36" font-size="16" font-weight="600" fill="#e8e8e8">and и or: короткая схема</text>
+  <text x="28" y="58" font-size="13" fill="#9a9fa6">вычисление слева направо, результат это один из операндов</text>
+
+  <text x="28" y="96" font-size="14" font-weight="600" fill="#e8e8e8">0 or [] or 7 or 9</text>
+  <rect x="60" y="130" width="110" height="50" rx="8" fill="#34363a" stroke="#8a8f98"/>
+  <text x="115" y="161" font-size="16" fill="#a9aeb5" text-anchor="middle">0</text>
+  <rect x="190" y="130" width="110" height="50" rx="8" fill="#34363a" stroke="#8a8f98"/>
+  <text x="245" y="161" font-size="16" fill="#a9aeb5" text-anchor="middle">[]</text>
+  <rect x="320" y="130" width="110" height="50" rx="8" fill="#1d3a2b" stroke="#6fcf97"/>
+  <text x="375" y="161" font-size="16" fill="#d5f5e3" text-anchor="middle">7</text>
+  <rect x="450" y="130" width="110" height="50" rx="8" fill="none" stroke="#8a8f98" stroke-dasharray="5 4"/>
+  <text x="505" y="161" font-size="16" fill="#a9aeb5" text-anchor="middle">9</text>
+  <text x="180" y="160" font-size="12" fill="#9a9fa6" text-anchor="middle">or</text>
+  <text x="310" y="160" font-size="12" fill="#9a9fa6" text-anchor="middle">or</text>
+  <text x="440" y="160" font-size="12" fill="#9a9fa6" text-anchor="middle">or</text>
+  <text x="115" y="202" font-size="12" fill="#b8bcc2" text-anchor="middle">falsy: дальше</text>
+  <text x="245" y="202" font-size="12" fill="#b8bcc2" text-anchor="middle">falsy: дальше</text>
+  <text x="375" y="202" font-size="12" fill="#d5f5e3" text-anchor="middle">truthy: стоп</text>
+  <text x="505" y="202" font-size="12" fill="#b8bcc2" text-anchor="middle">не вычисляется</text>
+  <rect x="590" y="130" width="142" height="50" rx="10" fill="#1d3a2b" stroke="#6fcf97"/>
+  <text x="661" y="160" font-size="14" fill="#d5f5e3" text-anchor="middle">результат: 7</text>
+  <path d="M375 128 C 375 96, 661 96, 661 128" fill="none" stroke="#6fcf97" stroke-width="2" marker-end="url(#ao-green)"/>
+
+  <text x="28" y="252" font-size="14" font-weight="600" fill="#e8e8e8">3 and [] and 9</text>
+  <rect x="60" y="286" width="110" height="50" rx="8" fill="#1f3350" stroke="#6ea8fe"/>
+  <text x="115" y="317" font-size="16" fill="#cfe2ff" text-anchor="middle">3</text>
+  <rect x="190" y="286" width="110" height="50" rx="8" fill="#4a2424" stroke="#ef6f6c"/>
+  <text x="245" y="317" font-size="16" fill="#ffd0ce" text-anchor="middle">[]</text>
+  <rect x="320" y="286" width="110" height="50" rx="8" fill="none" stroke="#8a8f98" stroke-dasharray="5 4"/>
+  <text x="375" y="317" font-size="16" fill="#a9aeb5" text-anchor="middle">9</text>
+  <text x="180" y="316" font-size="12" fill="#9a9fa6" text-anchor="middle">and</text>
+  <text x="310" y="316" font-size="12" fill="#9a9fa6" text-anchor="middle">and</text>
+  <text x="115" y="358" font-size="12" fill="#b8bcc2" text-anchor="middle">truthy: дальше</text>
+  <text x="245" y="358" font-size="12" fill="#ffd0ce" text-anchor="middle">falsy: стоп</text>
+  <text x="375" y="358" font-size="12" fill="#b8bcc2" text-anchor="middle">не вычисляется</text>
+  <rect x="590" y="286" width="142" height="50" rx="10" fill="#4a3320" stroke="#f0a35e"/>
+  <text x="661" y="316" font-size="14" fill="#ffe2c4" text-anchor="middle">результат: []</text>
+  <path d="M245 284 C 245 252, 661 252, 661 284" fill="none" stroke="#f0a35e" stroke-width="2" marker-end="url(#ao-orange)"/>
+
+  <text x="28" y="398" font-size="13" fill="#b8bcc2">если стоп не наступил, возвращается последний операнд: 0 or [] даёт [], 1 and 2 даёт 2</text>
+</svg>

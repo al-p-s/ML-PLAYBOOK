@@ -1,0 +1,45 @@
+<svg viewBox="0 0 760 340" xmlns="http://www.w3.org/2000/svg" font-family="system-ui, sans-serif">
+  <defs>
+    <marker id="cc-blue" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6ea8fe"/>
+    </marker>
+    <marker id="cc-red" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#ef6f6c"/>
+    </marker>
+    <marker id="cc-green" viewBox="0 0 10 10" refX="8" refY="5" markerWidth="8" markerHeight="8" orient="auto-start-reverse">
+      <path d="M0 0 L10 5 L0 10 z" fill="#6fcf97"/>
+    </marker>
+  </defs>
+  <rect x="0" y="0" width="760" height="340" rx="16" fill="#232426" stroke="#3a3c40"/>
+  <text x="28" y="36" font-size="16" font-weight="600" fill="#e8e8e8">Цепочка a &lt; b &lt; c</text>
+  <text x="28" y="58" font-size="13" fill="#9a9fa6">слева направо, остановка на первом False</text>
+
+  <rect x="28" y="84" width="130" height="60" rx="10" fill="#1f3350" stroke="#6ea8fe"/>
+  <text x="93" y="119" font-size="14" fill="#cfe2ff" text-anchor="middle">вычислить a</text>
+  <rect x="192" y="84" width="170" height="60" rx="10" fill="#1f3350" stroke="#6ea8fe"/>
+  <text x="277" y="109" font-size="14" fill="#cfe2ff" text-anchor="middle">вычислить b</text>
+  <text x="277" y="129" font-size="13" fill="#cfe2ff" text-anchor="middle">(один раз)</text>
+  <rect x="396" y="84" width="120" height="60" rx="10" fill="#1f3350" stroke="#6ea8fe"/>
+  <text x="456" y="119" font-size="14" fill="#cfe2ff" text-anchor="middle">a &lt; b ?</text>
+  <rect x="555" y="84" width="177" height="60" rx="10" fill="#4a3320" stroke="#f0a35e"/>
+  <text x="643" y="109" font-size="14" fill="#ffe2c4" text-anchor="middle">вычислить c,</text>
+  <text x="643" y="129" font-size="14" fill="#ffe2c4" text-anchor="middle">сравнить b &lt; c</text>
+
+  <line x1="158" y1="114" x2="190" y2="114" stroke="#6ea8fe" stroke-width="2" marker-end="url(#cc-blue)"/>
+  <line x1="362" y1="114" x2="394" y2="114" stroke="#6ea8fe" stroke-width="2" marker-end="url(#cc-blue)"/>
+  <line x1="516" y1="114" x2="553" y2="114" stroke="#6fcf97" stroke-width="2" marker-end="url(#cc-green)"/>
+  <text x="534" y="104" font-size="13" fill="#d5f5e3" text-anchor="middle">да</text>
+
+  <line x1="456" y1="144" x2="456" y2="194" stroke="#ef6f6c" stroke-width="2" marker-end="url(#cc-red)"/>
+  <text x="468" y="174" font-size="13" fill="#ffd0ce">нет</text>
+  <rect x="371" y="196" width="170" height="60" rx="10" fill="#4a2424" stroke="#ef6f6c"/>
+  <text x="456" y="221" font-size="14" fill="#ffd0ce" text-anchor="middle">результат False</text>
+  <text x="456" y="241" font-size="13" fill="#ffd0ce" text-anchor="middle">c не вычисляется</text>
+
+  <line x1="644" y1="144" x2="644" y2="194" stroke="#6fcf97" stroke-width="2" marker-end="url(#cc-green)"/>
+  <rect x="558" y="196" width="172" height="60" rx="10" fill="#1d3a2b" stroke="#6fcf97"/>
+  <text x="644" y="231" font-size="14" fill="#d5f5e3" text-anchor="middle">результат: b &lt; c</text>
+
+  <text x="28" y="292" font-size="13" fill="#b8bcc2">a &lt; b &lt; c   это   a &lt; b and b &lt; c, но b вычисляется один раз</text>
+  <text x="28" y="314" font-size="13" fill="#b8bcc2">1 in [1, 2] == True   это   1 in [1, 2] and [1, 2] == True   →   False</text>
+</svg>
