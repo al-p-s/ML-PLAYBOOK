@@ -11,11 +11,11 @@ title: Roadmap
 
 ## Этапы
 
-### 1. Python and Tools
+### 1. Python and Tools → `01-python-tools`
 - [x] Python: Data Structures and Basic Types → [data-structures](01-python-tools/data-structures.md)
 - [x] Python: Operators and Expressions → [operators-n-expressions](01-python-tools/operators-n-expressions.md)
 - [ ] Python: Functions (arguments, default values, scope)
-- [ ] Python: Iterators and Generators
+- [ ] Python: Control Flow, Iterators and Generators (for, while, iter/next, yield)
 - [ ] Python: Decorators
 - [ ] Python: OOP
 - [ ] Python: Type Hints
