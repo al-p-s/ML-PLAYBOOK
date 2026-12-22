@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 256" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <rect x="1" y="1" width="758" height="254" rx="16" fill="#232426" stroke="#3a3c40"/>
+  <text x="24" y="34" font-size="16" font-weight="600" fill="#e8e8e8">Виды параметров</text>
+  <text x="24" y="54" font-size="13" fill="#9a9fa6">порядок в сигнатуре строго слева направо</text>
+  <text x="24" y="88" font-size="15" font-weight="600" fill="#e8e8e8">def f(a, b, /, c, d=1, *args, e, g=2, **kwargs):</text>
+
+  <!-- a, b -->
+  <rect x="24" y="108" width="96" height="34" rx="8" fill="#1f3350" stroke="#6ea8fe" stroke-width="1.5"/>
+  <text x="72" y="130" font-size="13" text-anchor="middle" fill="#cfe2ff">a, b</text>
+  <rect x="24" y="150" width="96" height="50" rx="8" fill="#2c2e31" stroke="#6ea8fe" stroke-width="1.2"/>
+  <text x="72" y="171" font-size="12" text-anchor="middle" fill="#cfe2ff">только по</text>
+  <text x="72" y="189" font-size="12" text-anchor="middle" fill="#cfe2ff">позиции</text>
+
+  <!-- разделитель / -->
+  <rect x="130" y="108" width="32" height="92" rx="8" fill="#34363a" stroke="#8a8f98" stroke-dasharray="4 3"/>
+  <text x="146" y="160" font-size="16" font-weight="600" text-anchor="middle" fill="#e8e8e8">/</text>
+
+  <!-- c, d=1 -->
+  <rect x="172" y="108" width="126" height="34" rx="8" fill="#1f3350" stroke="#6ea8fe" stroke-width="1.5"/>
+  <text x="235" y="130" font-size="13" text-anchor="middle" fill="#cfe2ff">c, d=1</text>
+  <rect x="172" y="150" width="126" height="50" rx="8" fill="#2c2e31" stroke="#6ea8fe" stroke-width="1.2"/>
+  <text x="235" y="171" font-size="12" text-anchor="middle" fill="#cfe2ff">позиция</text>
+  <text x="235" y="189" font-size="12" text-anchor="middle" fill="#cfe2ff">или имя</text>
+
+  <!-- *args / * -->
+  <rect x="308" y="108" width="124" height="34" rx="8" fill="#4a3320" stroke="#f0a35e" stroke-width="1.5"/>
+  <text x="370" y="130" font-size="13" text-anchor="middle" fill="#ffe2c4">*args (или *)</text>
+  <rect x="308" y="150" width="124" height="50" rx="8" fill="#2c2e31" stroke="#f0a35e" stroke-width="1.2"/>
+  <text x="370" y="171" font-size="12" text-anchor="middle" fill="#ffe2c4">лишние в tuple</text>
+  <text x="370" y="189" font-size="12" text-anchor="middle" fill="#f5c08f">+ граница kw-only</text>
+
+  <!-- e, g=2 -->
+  <rect x="442" y="108" width="126" height="34" rx="8" fill="#1d3a2b" stroke="#6fcf97" stroke-width="1.5"/>
+  <text x="505" y="130" font-size="13" text-anchor="middle" fill="#d5f5e3">e, g=2</text>
+  <rect x="442" y="150" width="126" height="50" rx="8" fill="#2c2e31" stroke="#6fcf97" stroke-width="1.2"/>
+  <text x="505" y="171" font-size="12" text-anchor="middle" fill="#d5f5e3">только</text>
+  <text x="505" y="189" font-size="12" text-anchor="middle" fill="#d5f5e3">по имени</text>
+
+  <!-- **kwargs -->
+  <rect x="578" y="108" width="158" height="34" rx="8" fill="#4a3320" stroke="#f0a35e" stroke-width="1.5"/>
+  <text x="657" y="130" font-size="13" text-anchor="middle" fill="#ffe2c4">**kwargs</text>
+  <rect x="578" y="150" width="158" height="50" rx="8" fill="#2c2e31" stroke="#f0a35e" stroke-width="1.2"/>
+  <text x="657" y="171" font-size="12" text-anchor="middle" fill="#ffe2c4">лишние именованные</text>
+  <text x="657" y="189" font-size="12" text-anchor="middle" fill="#ffe2c4">в dict</text>
+
+  <text x="24" y="232" font-size="13" fill="#b8bcc2">При вызове: сначала позиционные аргументы, затем именованные, затем значения по умолчанию.</text>
+</svg>

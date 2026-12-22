@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 364" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="lg-b" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#6ea8fe"/></marker>
+  </defs>
+  <rect x="1" y="1" width="758" height="362" rx="16" fill="#232426" stroke="#3a3c40"/>
+  <text x="24" y="34" font-size="16" font-weight="600" fill="#e8e8e8">Поиск имени: LEGB</text>
+  <text x="24" y="54" font-size="13" fill="#9a9fa6">поиск идёт изнутри наружу — первая область, где имя найдено, побеждает</text>
+
+  <!-- B (built-in) -->
+  <rect x="24" y="72" width="712" height="250" rx="10" fill="#1f3350" stroke="#6ea8fe" stroke-width="1.5"/>
+  <text x="40" y="96" font-size="13" font-weight="600" fill="#cfe2ff">B (built-in): len, dict, print</text>
+
+  <!-- G (global) -->
+  <rect x="48" y="108" width="596" height="196" rx="10" fill="#1d3a2b" stroke="#6fcf97" stroke-width="1.5"/>
+  <text x="64" y="132" font-size="13" font-weight="600" fill="#d5f5e3">G (global): имена модуля</text>
+
+  <!-- E (enclosing) -->
+  <rect x="72" y="144" width="480" height="142" rx="10" fill="#4a3320" stroke="#f0a35e" stroke-width="1.5"/>
+  <text x="88" y="168" font-size="13" font-weight="600" fill="#ffe2c4">E (enclosing): объемлющая функция</text>
+
+  <!-- L (local) -->
+  <rect x="96" y="180" width="364" height="88" rx="10" fill="#4a2424" stroke="#ef6f6c" stroke-width="1.5"/>
+  <text x="112" y="204" font-size="13" font-weight="600" fill="#ffd0ce">L (local): текущая функция</text>
+
+  <!-- Стартовый узел и стрелка наружу через все 4 границы -->
+  <rect x="120" y="220" width="90" height="32" rx="8" fill="#1f3350" stroke="#6ea8fe" stroke-width="1.5"/>
+  <text x="165" y="241" font-size="13" text-anchor="middle" fill="#cfe2ff">имя?</text>
+
+  <line x1="210" y1="236" x2="710" y2="236" stroke="#6ea8fe" stroke-width="2.5" marker-end="url(#lg-b)"/>
+  <text x="335" y="228" font-size="12" text-anchor="middle" fill="#ffd0ce">нет в L →</text>
+  <text x="506" y="228" font-size="12" text-anchor="middle" fill="#ffe2c4">E →</text>
+  <text x="598" y="228" font-size="12" text-anchor="middle" fill="#d5f5e3">G →</text>
+  <text x="684" y="228" font-size="12" text-anchor="middle" fill="#cfe2ff">B</text>
+
+  <text x="24" y="346" font-size="13" fill="#b8bcc2">Если имя не найдено ни в одной из областей L → E → G → B, возникает NameError.</text>
+</svg>

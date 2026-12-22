@@ -11,11 +11,12 @@ title: Roadmap
 
 ## Этапы
 
-### 1. Python and Tools
-- [x] Python: Data Structures and Basic Types → [data-structures](01-python-tools/data-structures.md)
-- [x] Python: Operators and Expressions → [operators-n-expressions](01-python-tools/operators-n-expressions.md)
-- [ ] Python: Functions (arguments, default values, scope)
-- [ ] Python: Iterators and Generators
+### 1. Python and Tools → `01-python-tools`
+- [x] Python: Data Structures and Basic Types → [data-structures](01-python-tools/01_data-structures.md)
+- [x] Python: Operators and Expressions → [operators-n-expressions](01-python-tools/02_operators-n-expressions.md)
+- [x] Python: Functions (arguments, default values, scope) → [functions](01-python-tools/03_functions.md)
+- [ ] Python: Control Flow, Iterators and Generators (for, while, iter/next, yield)
+- [ ] Python: Exceptions, Context Managers and Modules (try/except, with, files, imports)
 - [ ] Python: Decorators
 - [ ] Python: OOP
 - [ ] Python: Type Hints
@@ -25,14 +26,12 @@ title: Roadmap
 - [ ] NumPy
 - [ ] Pandas
 - [ ] Matplotlib / Seaborn
-- [ ] scikit-learn: pipelines, cross-validation
 
 ### 2. Backend and MLOps → `02-mlops-basics`
-- [ ] Git, environments, reproducibility
+- [ ] Git, environments, reproducibility (branches, uv, pyproject.toml)
 - [ ] REST API and Client-Server Architecture: HTTP, methods, status codes, JSON
 - [ ] FastAPI: routes, Pydantic, asynchronous endpoints
 - [ ] Working with Databases from Python, external API integration
-- [ ] Experiments and Tracking (MLflow or equivalent)
 - [ ] Model Deployment: Docker
 
 ### 3. Mathematics → `03-math`
@@ -49,6 +48,8 @@ title: Roadmap
 - [ ] Gradient Boosting
 - [ ] Clustering, Dimensionality Reduction (PCA)
 - [ ] Feature Engineering
+- [ ] scikit-learn: pipelines, cross-validation
+- [ ] Experiments and Tracking (MLflow or equivalent)
 
 ### 5. Deep Learning → `05-deep-learning`
 - [ ] Perceptron, Backpropagation

@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 326" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="pa-b" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#6ea8fe"/></marker>
+    <marker id="pa-g" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#6fcf97"/></marker>
+  </defs>
+  <rect x="1" y="1" width="758" height="324" rx="16" fill="#232426" stroke="#3a3c40"/>
+  <text x="24" y="34" font-size="16" font-weight="600" fill="#e8e8e8">Передача по присваиванию</text>
+  <text x="24" y="54" font-size="13" fill="#9a9fa6">change(a, b) при a = [0], b = 5: параметры получают ссылки на те же объекты</text>
+
+  <line x1="368" y1="74" x2="368" y2="306" stroke="#3a3c40"/>
+
+  <!-- Левая панель: при входе -->
+  <text x="24" y="88" font-size="13" font-weight="600" fill="#b8bcc2">При входе в функцию</text>
+
+  <rect x="24" y="106" width="60" height="34" rx="8" fill="#1f3350" stroke="#6ea8fe" stroke-width="1.5"/>
+  <text x="54" y="128" font-size="13" text-anchor="middle" fill="#cfe2ff">a</text>
+  <rect x="24" y="154" width="60" height="34" rx="8" fill="#1f3350" stroke="#6ea8fe" stroke-width="1.5"/>
+  <text x="54" y="176" font-size="13" text-anchor="middle" fill="#cfe2ff">lst</text>
+  <rect x="196" y="130" width="110" height="34" rx="8" fill="#4a3320" stroke="#f0a35e" stroke-width="1.5"/>
+  <text x="251" y="152" font-size="13" text-anchor="middle" fill="#ffe2c4">[0]</text>
+  <line x1="84" y1="123" x2="194" y2="142" stroke="#6ea8fe" stroke-width="2" marker-end="url(#pa-b)"/>
+  <line x1="84" y1="171" x2="194" y2="152" stroke="#6ea8fe" stroke-width="2" marker-end="url(#pa-b)"/>
+
+  <rect x="24" y="214" width="60" height="34" rx="8" fill="#1f3350" stroke="#6ea8fe" stroke-width="1.5"/>
+  <text x="54" y="236" font-size="13" text-anchor="middle" fill="#cfe2ff">b</text>
+  <rect x="24" y="262" width="60" height="34" rx="8" fill="#1f3350" stroke="#6ea8fe" stroke-width="1.5"/>
+  <text x="54" y="284" font-size="13" text-anchor="middle" fill="#cfe2ff">n</text>
+  <rect x="196" y="238" width="110" height="34" rx="8" fill="#4a3320" stroke="#f0a35e" stroke-width="1.5"/>
+  <text x="251" y="260" font-size="13" text-anchor="middle" fill="#ffe2c4">5</text>
+  <line x1="84" y1="231" x2="194" y2="250" stroke="#6ea8fe" stroke-width="2" marker-end="url(#pa-b)"/>
+  <line x1="84" y1="279" x2="194" y2="260" stroke="#6ea8fe" stroke-width="2" marker-end="url(#pa-b)"/>
+
+  <!-- Правая панель: после выполнения -->
+  <text x="394" y="88" font-size="13" font-weight="600" fill="#b8bcc2">После append(1), n += 1 и lst = [100]</text>
+
+  <rect x="394" y="106" width="60" height="34" rx="8" fill="#1f3350" stroke="#6ea8fe" stroke-width="1.5"/>
+  <text x="424" y="128" font-size="13" text-anchor="middle" fill="#cfe2ff">a</text>
+  <rect x="574" y="106" width="150" height="34" rx="8" fill="#4a3320" stroke="#ef6f6c" stroke-width="1.5"/>
+  <text x="649" y="128" font-size="13" text-anchor="middle" fill="#ffd0ce">[0, 1] (изменён)</text>
+  <line x1="454" y1="123" x2="572" y2="123" stroke="#6ea8fe" stroke-width="2" marker-end="url(#pa-b)"/>
+
+  <rect x="394" y="154" width="60" height="34" rx="8" fill="#1f3350" stroke="#6ea8fe" stroke-width="1.5"/>
+  <text x="424" y="176" font-size="13" text-anchor="middle" fill="#cfe2ff">lst</text>
+  <rect x="574" y="154" width="150" height="34" rx="8" fill="#1d3a2b" stroke="#6fcf97" stroke-width="1.5"/>
+  <text x="649" y="176" font-size="13" text-anchor="middle" fill="#d5f5e3">[100] (новый)</text>
+  <line x1="454" y1="171" x2="572" y2="171" stroke="#6fcf97" stroke-width="2" marker-end="url(#pa-g)"/>
+
+  <rect x="394" y="214" width="60" height="34" rx="8" fill="#1f3350" stroke="#6ea8fe" stroke-width="1.5"/>
+  <text x="424" y="236" font-size="13" text-anchor="middle" fill="#cfe2ff">b</text>
+  <rect x="574" y="214" width="150" height="34" rx="8" fill="#4a3320" stroke="#f0a35e" stroke-width="1.5"/>
+  <text x="649" y="236" font-size="13" text-anchor="middle" fill="#ffe2c4">5 (без изменений)</text>
+  <line x1="454" y1="231" x2="572" y2="231" stroke="#6ea8fe" stroke-width="2" marker-end="url(#pa-b)"/>
+
+  <rect x="394" y="262" width="60" height="34" rx="8" fill="#1f3350" stroke="#6ea8fe" stroke-width="1.5"/>
+  <text x="424" y="284" font-size="13" text-anchor="middle" fill="#cfe2ff">n</text>
+  <rect x="574" y="262" width="150" height="34" rx="8" fill="#1d3a2b" stroke="#6fcf97" stroke-width="1.5"/>
+  <text x="649" y="284" font-size="13" text-anchor="middle" fill="#d5f5e3">6 (новый)</text>
+  <line x1="454" y1="279" x2="572" y2="279" stroke="#6fcf97" stroke-width="2" marker-end="url(#pa-g)"/>
+</svg>
