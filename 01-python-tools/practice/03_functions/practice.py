@@ -17,10 +17,11 @@
 #     print(id(bucket))
 #     return bucket
 
-log = []
+x = 10
 
-def record(msg):
-    log.append(msg)
+def g():
+    print("вошли")
+    x = x + 1
 
-record("a"); record("b")
-print(log)
+print("def выполнен")
+g()
