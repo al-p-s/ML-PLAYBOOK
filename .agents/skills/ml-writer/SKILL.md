@@ -14,7 +14,7 @@ description: >-
 
 I am building a personal ML Playbook (Obsidian, Markdown, Git) - a self-contained mini-textbook written in my own voice. It must read smoothly from chapter 1 onward and be clear to any reader with a basic background.
 
-**Important:** a chapter is NOT a transcript of a tutor chat. Never leak dialogue traces, tutor corrections, or unexplained practice-exercise variables/formulas into the chapter.
+**Important:** a chapter is NOT a transcript of a tutor chat. This skill may be used either in a fresh chat or right after an `ml-tutor` study session in the same chat (using the session context to capture nuances accurately), but never leak dialogue traces, tutor corrections, or unexplained practice-exercise variables/formulas into the chapter.
 
 At the start of a chapter-writing session, read:
 
@@ -32,7 +32,7 @@ At the start of a chapter-writing session, read:
 ## Narrative and Editorial Rules
 
 1. **Order from simple to complex:** H3 subtopics inside `## Как это устроено` must progress naturally without forward-referencing concepts explained later in the same chapter.
-2. **No duplicates across chapters (Source of Truth):** if a concept is already explained in depth in an earlier chapter, do NOT re-explain it. Mention it in 1 sentence and add a relative Markdown link, e.g. `[data-structures](01_data-structures.md)`.
+2. **No duplicates across chapters (Source of Truth) and backfill:** if a concept is already explained in depth in an earlier chapter, do NOT re-explain it - mention it in 1 sentence and add a relative Markdown link, e.g. `[data-structures](01_data-structures.md)`. Conversely, if a detail surfaced during study that canonically belongs to an earlier chapter, add a concise note to that earlier chapter (backfill) and link to it instead of duplicating.
 3. **No silent forward references:** respect the order in `00-roadmap.md`. If mentioning a concept from a future chapter is unavoidable, add a brief parenthetical note (e.g. «подробнее в главе про ООП») or simplify the example.
 4. **Short inline examples:** place concise illustrative snippets (3-6 lines, with expected output in comments) directly inside the relevant H3/H4 subsections right next to the explanation.
 5. **Practical remarks inline:** weave brief 1-2 sentence practical notes directly into subsections where relevant (real production/ML/DS usage, interviews, classic bugs) using:
@@ -45,7 +45,7 @@ At the start of a chapter-writing session, read:
 
 ## Formatting and Style Rules
 
-- **File naming:** numbered prefix matching stage order, e.g. `01-python-tools/04_control-flow-iterators.md`, assets in `assets/04_control-flow-iterators/`.
+- **File naming:** numbered prefix matching stage order, e.g. `01-python-tools/04_control-flow.md`, assets in `assets/04_control-flow/`.
 - Follow `templates/chapter.md`: `Суть`, `Как это устроено`, `Математика`, `Код`, `Применяемость`, `Ссылки`. Do not add extra sections (no self-check quizzes).
 - Write in Russian; introduce key terms in bold with English equivalent in parentheses on first mention: `**термин (english term)**`.
 - **Punctuation:** always use regular hyphens `-`, NEVER em-dashes.
@@ -90,3 +90,4 @@ Before reporting the chapter as done:
 2. Validate all chapter SVGs (valid XML, unique `id` attributes, no `c2pa`, all referenced files exist, no unused/orphaned SVGs).
 3. Check that there are no em-dashes, no italics on language/library names, and no leftover chat traces.
 4. Tick `[x]` and add the link in `00-roadmap.md`.
+5. Backfill & cross-link pass: scan earlier chapters in the same stage to turn any text-only forward references to the new chapter into clickable Markdown links, and backfill any small facts that surfaced during study and belong in an earlier chapter.

@@ -1,0 +1,46 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 280" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="pp-r" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#ef6f6c"/></marker>
+    <marker id="pp-g" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#6fcf97"/></marker>
+    <marker id="pp-b" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#6ea8fe"/></marker>
+  </defs>
+  <rect x="1" y="1" width="758" height="278" rx="16" fill="#232426" stroke="#3a3c40"/>
+  <text x="28" y="36" font-size="16" font-weight="600" fill="#e8e8e8">Списки против тянущего конвейера генераторов</text>
+  <text x="28" y="56" font-size="13" fill="#9a9fa6">при обработке n элементов списки материализуют каждый этап целиком, генераторы тянут по одному</text>
+
+  <!-- Row 1: Eager Lists -->
+  <rect x="28" y="78" width="704" height="84" rx="12" fill="#2c2e31" stroke="#ef6f6c" stroke-width="1.5"/>
+  <text x="44" y="100" font-size="13" font-weight="600" fill="#ffd0ce">Списки (eager): память O(n) на каждом этапе</text>
+
+  <rect x="44" y="112" width="176" height="36" rx="8" fill="#4a2424" stroke="#ef6f6c" stroke-width="1.2"/>
+  <text x="132" y="135" font-size="12.5" text-anchor="middle" fill="#ffd0ce">read_all() -> [n строк]</text>
+
+  <line x1="222" y1="130" x2="262" y2="130" stroke="#ef6f6c" stroke-width="2" marker-end="url(#pp-r)"/>
+
+  <rect x="266" y="112" width="194" height="36" rx="8" fill="#4a2424" stroke="#ef6f6c" stroke-width="1.2"/>
+  <text x="363" y="135" font-size="12.5" text-anchor="middle" fill="#ffd0ce">clean_all() -> [n строк]</text>
+
+  <line x1="462" y1="130" x2="502" y2="130" stroke="#ef6f6c" stroke-width="2" marker-end="url(#pp-r)"/>
+
+  <rect x="506" y="112" width="210" height="36" rx="8" fill="#4a2424" stroke="#ef6f6c" stroke-width="1.2"/>
+  <text x="611" y="135" font-size="12.5" text-anchor="middle" fill="#ffd0ce">for x in cleaned (все в RAM)</text>
+
+  <!-- Row 2: Pull Pipeline -->
+  <rect x="28" y="176" width="704" height="84" rx="12" fill="#2c2e31" stroke="#6fcf97" stroke-width="1.5"/>
+  <text x="44" y="198" font-size="13" font-weight="600" fill="#d5f5e3">Генераторы (lazy pull-pipeline): память O(1) - в RAM всегда 1 текущий элемент</text>
+
+  <rect x="44" y="210" width="176" height="36" rx="8" fill="#1d3a2b" stroke="#6fcf97" stroke-width="1.2"/>
+  <text x="132" y="233" font-size="12.5" text-anchor="middle" fill="#d5f5e3">read_lines() (yield 1)</text>
+
+  <line x1="222" y1="223" x2="262" y2="223" stroke="#6fcf97" stroke-width="2" marker-end="url(#pp-g)"/>
+  <line x1="264" y1="236" x2="224" y2="236" stroke="#6ea8fe" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#pp-b)"/>
+
+  <rect x="266" y="210" width="194" height="36" rx="8" fill="#1d3a2b" stroke="#6fcf97" stroke-width="1.2"/>
+  <text x="363" y="233" font-size="12.5" text-anchor="middle" fill="#d5f5e3">clean_lines() (yield 1)</text>
+
+  <line x1="462" y1="223" x2="502" y2="223" stroke="#6fcf97" stroke-width="2" marker-end="url(#pp-g)"/>
+  <line x1="504" y1="236" x2="464" y2="236" stroke="#6ea8fe" stroke-width="1.5" stroke-dasharray="4,3" marker-end="url(#pp-b)"/>
+
+  <rect x="506" y="210" width="210" height="36" rx="8" fill="#1f3350" stroke="#6ea8fe" stroke-width="1.5"/>
+  <text x="611" y="233" font-size="12.5" text-anchor="middle" fill="#cfe2ff">for item in pipeline (тянет next)</text>
+</svg>

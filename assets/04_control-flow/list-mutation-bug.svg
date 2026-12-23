@@ -1,0 +1,61 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 315" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="lm-r" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#ef6f6c"/></marker>
+    <marker id="lm-b" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#6ea8fe"/></marker>
+  </defs>
+  <rect x="1" y="1" width="758" height="313" rx="16" fill="#232426" stroke="#3a3c40"/>
+  <text x="28" y="36" font-size="16" font-weight="600" fill="#e8e8e8">Ловушка: удаление из list во время цикла for</text>
+  <text x="28" y="56" font-size="13" fill="#9a9fa6">nums = [2, 4, 6]; for x in nums: if x % 2 == 0: nums.remove(x)</text>
+
+  <!-- Step 1 -->
+  <rect x="28" y="80" width="218" height="162" rx="12" fill="#2c2e31" stroke="#44474c" stroke-width="1.5"/>
+  <text x="137" y="104" font-size="13.5" font-weight="600" text-anchor="middle" fill="#cfe2ff">Шаг 1: index = 0</text>
+  <text x="137" y="122" font-size="12" text-anchor="middle" fill="#b8bcc2">x = nums[0] = 2 -> remove(2)</text>
+
+  <rect x="46" y="140" width="54" height="36" rx="8" fill="#4a2424" stroke="#ef6f6c" stroke-width="1.5"/>
+  <text x="73" y="163" font-size="14" font-weight="600" text-anchor="middle" fill="#ffd0ce">2</text>
+  <rect x="110" y="140" width="54" height="36" rx="8" fill="#1f3350" stroke="#6ea8fe" stroke-width="1.2"/>
+  <text x="137" y="163" font-size="14" font-weight="600" text-anchor="middle" fill="#cfe2ff">4</text>
+  <rect x="174" y="140" width="54" height="36" rx="8" fill="#1f3350" stroke="#6ea8fe" stroke-width="1.2"/>
+  <text x="201" y="163" font-size="14" font-weight="600" text-anchor="middle" fill="#cfe2ff">6</text>
+
+  <text x="73" y="192" font-size="12" text-anchor="middle" fill="#ef6f6c">[0] ▲</text>
+  <text x="137" y="192" font-size="12" text-anchor="middle" fill="#9a9fa6">[1]</text>
+  <text x="201" y="192" font-size="12" text-anchor="middle" fill="#9a9fa6">[2]</text>
+  <text x="137" y="222" font-size="12" text-anchor="middle" fill="#f0a35e">хвост сдвигается влево!</text>
+
+  <!-- Arrow 1 -> 2 -->
+  <line x1="248" y1="158" x2="269" y2="158" stroke="#6ea8fe" stroke-width="2" marker-end="url(#lm-b)"/>
+
+  <!-- Step 2 -->
+  <rect x="271" y="80" width="218" height="162" rx="12" fill="#2c2e31" stroke="#ef6f6c" stroke-width="1.5"/>
+  <text x="380" y="104" font-size="13.5" font-weight="600" text-anchor="middle" fill="#ffd0ce">Шаг 2: index = 1</text>
+  <text x="380" y="122" font-size="12" text-anchor="middle" fill="#b8bcc2">x = nums[1] = 6 -> remove(6)</text>
+
+  <rect x="305" y="140" width="64" height="36" rx="8" fill="#4a3320" stroke="#f0a35e" stroke-width="1.5"/>
+  <text x="337" y="163" font-size="14" font-weight="600" text-anchor="middle" fill="#ffe2c4">4</text>
+  <rect x="385" y="140" width="64" height="36" rx="8" fill="#4a2424" stroke="#ef6f6c" stroke-width="1.5"/>
+  <text x="417" y="163" font-size="14" font-weight="600" text-anchor="middle" fill="#ffd0ce">6</text>
+
+  <text x="337" y="192" font-size="12" text-anchor="middle" fill="#f0a35e">[0] пропущен!</text>
+  <text x="417" y="192" font-size="12" text-anchor="middle" fill="#ef6f6c">[1] ▲</text>
+  <text x="380" y="222" font-size="12" text-anchor="middle" fill="#f08a87">4 уехала на [0], а курсор на [1]</text>
+
+  <!-- Arrow 2 -> 3 -->
+  <line x1="491" y1="158" x2="512" y2="158" stroke="#ef6f6c" stroke-width="2" marker-end="url(#lm-r)"/>
+
+  <!-- Step 3 -->
+  <rect x="514" y="80" width="218" height="162" rx="12" fill="#2c2e31" stroke="#44474c" stroke-width="1.5"/>
+  <text x="623" y="104" font-size="13.5" font-weight="600" text-anchor="middle" fill="#cfe2ff">Шаг 3: index = 2</text>
+  <text x="623" y="122" font-size="12" text-anchor="middle" fill="#b8bcc2">2 &gt;= len(nums) (1) -> Stop</text>
+
+  <rect x="583" y="140" width="80" height="36" rx="8" fill="#4a2424" stroke="#ef6f6c" stroke-width="1.5"/>
+  <text x="623" y="163" font-size="14" font-weight="600" text-anchor="middle" fill="#ffd0ce">4</text>
+
+  <text x="623" y="192" font-size="12" text-anchor="middle" fill="#9a9fa6">[0]</text>
+  <text x="623" y="222" font-size="12" font-weight="600" text-anchor="middle" fill="#ffd0ce">Итог: nums == [4]</text>
+
+  <!-- Safe fix banner -->
+  <rect x="28" y="258" width="704" height="38" rx="10" fill="#1d3a2b" stroke="#6fcf97" stroke-width="1.5"/>
+  <text x="380" y="282" font-size="13" text-anchor="middle" fill="#d5f5e3">Безопасно и за O(n): result = [x for x in nums if x % 2 != 0]   или на месте: nums[:] = [...]</text>
+</svg>

@@ -1,0 +1,62 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 310" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="ivi-b" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#6ea8fe"/></marker>
+    <marker id="ivi-g" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#6fcf97"/></marker>
+    <marker id="ivi-o" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#f0a35e"/></marker>
+  </defs>
+  <rect x="1" y="1" width="758" height="308" rx="16" fill="#232426" stroke="#3a3c40"/>
+  <text x="28" y="36" font-size="16" font-weight="600" fill="#e8e8e8">Протокол итерации: iterable и независимые итераторы</text>
+  <text x="28" y="56" font-size="13" fill="#9a9fa6">один многоразовый iterable может создать сколько угодно независимых одноразовых итераторов</text>
+
+  <!-- Iterable box -->
+  <rect x="28" y="84" width="230" height="148" rx="12" fill="#1f3350" stroke="#6ea8fe" stroke-width="1.5"/>
+  <text x="143" y="108" font-size="14" font-weight="600" text-anchor="middle" fill="#cfe2ff">iterable (nums)</text>
+  <text x="143" y="126" font-size="12" text-anchor="middle" fill="#9ec5fe">хранит данные, НЕ хранит позицию</text>
+
+  <!-- Elements inside list -->
+  <rect x="46" y="144" width="58" height="38" rx="8" fill="#2c2e31" stroke="#6ea8fe" stroke-width="1.2"/>
+  <text x="75" y="168" font-size="14" font-weight="600" text-anchor="middle" fill="#e8e8e8">10</text>
+  <rect x="114" y="144" width="58" height="38" rx="8" fill="#2c2e31" stroke="#6ea8fe" stroke-width="1.2"/>
+  <text x="143" y="168" font-size="14" font-weight="600" text-anchor="middle" fill="#e8e8e8">20</text>
+  <rect x="182" y="144" width="58" height="38" rx="8" fill="#2c2e31" stroke="#6ea8fe" stroke-width="1.2"/>
+  <text x="211" y="168" font-size="14" font-weight="600" text-anchor="middle" fill="#e8e8e8">30</text>
+
+  <text x="75" y="198" font-size="12" text-anchor="middle" fill="#9a9fa6">[0]</text>
+  <text x="143" y="198" font-size="12" text-anchor="middle" fill="#9a9fa6">[1]</text>
+  <text x="211" y="198" font-size="12" text-anchor="middle" fill="#9a9fa6">[2]</text>
+  <text x="143" y="220" font-size="12" text-anchor="middle" fill="#cfe2ff">многоразовый: iter(nums)</text>
+
+  <!-- Arrows from iterable to iterators -->
+  <path d="M260,130 L346,112" fill="none" stroke="#6ea8fe" stroke-width="2" marker-end="url(#ivi-b)"/>
+  <text x="303" y="108" font-size="12" text-anchor="middle" fill="#9ec5fe">iter(nums)</text>
+
+  <path d="M260,185 L346,204" fill="none" stroke="#6ea8fe" stroke-width="2" marker-end="url(#ivi-b)"/>
+  <text x="303" y="214" font-size="12" text-anchor="middle" fill="#9ec5fe">iter(nums)</text>
+
+  <!-- Iterator 1 -->
+  <rect x="350" y="80" width="210" height="72" rx="12" fill="#4a3320" stroke="#f0a35e" stroke-width="1.5"/>
+  <text x="455" y="104" font-size="14" font-weight="600" text-anchor="middle" fill="#ffe2c4">iterator it1</text>
+  <text x="455" y="124" font-size="12" text-anchor="middle" fill="#f5c08f">позиция = 2 (уже отдал 10, 20)</text>
+  <text x="455" y="142" font-size="12" text-anchor="middle" fill="#b8bcc2">iter(it1) is it1 == True</text>
+
+  <!-- Iterator 2 -->
+  <rect x="350" y="168" width="210" height="72" rx="12" fill="#1d3a2b" stroke="#6fcf97" stroke-width="1.5"/>
+  <text x="455" y="192" font-size="14" font-weight="600" text-anchor="middle" fill="#d5f5e3">iterator it2</text>
+  <text x="455" y="212" font-size="12" text-anchor="middle" fill="#8fdcae">позиция = 0 (ещё не начат)</text>
+  <text x="455" y="230" font-size="12" text-anchor="middle" fill="#b8bcc2">iter(it2) is it2 == True</text>
+
+  <!-- next() outputs -->
+  <line x1="562" y1="116" x2="616" y2="116" stroke="#f0a35e" stroke-width="2" marker-end="url(#ivi-o)"/>
+  <text x="589" y="106" font-size="12" text-anchor="middle" fill="#ffe2c4">next()</text>
+  <rect x="620" y="96" width="112" height="40" rx="10" fill="#2c2e31" stroke="#f0a35e" stroke-width="1.5"/>
+  <text x="676" y="121" font-size="13" font-weight="600" text-anchor="middle" fill="#ffe2c4">30, потом Stop</text>
+
+  <line x1="562" y1="204" x2="616" y2="204" stroke="#6fcf97" stroke-width="2" marker-end="url(#ivi-g)"/>
+  <text x="589" y="194" font-size="12" text-anchor="middle" fill="#d5f5e3">next()</text>
+  <rect x="620" y="184" width="112" height="40" rx="10" fill="#2c2e31" stroke="#6fcf97" stroke-width="1.5"/>
+  <text x="676" y="209" font-size="13" font-weight="600" text-anchor="middle" fill="#d5f5e3">10</text>
+
+  <!-- Bottom note -->
+  <rect x="28" y="254" width="704" height="36" rx="10" fill="#2c2e31" stroke="#44474c" stroke-width="1.2"/>
+  <text x="380" y="277" font-size="12.5" text-anchor="middle" fill="#b8bcc2">Каждый итератор - «чёрный ящик» с одной кнопкой next(): до первого вызова 0 шагов, bool(it) всегда True</text>
+</svg>

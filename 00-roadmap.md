@@ -15,7 +15,7 @@ title: Roadmap
 - [x] Python: Data Structures and Basic Types → [data-structures](01-python-tools/01_data-structures.md)
 - [x] Python: Operators and Expressions → [operators-n-expressions](01-python-tools/02_operators-n-expressions.md)
 - [x] Python: Functions (arguments, default values, scope) → [functions](01-python-tools/03_functions.md)
-- [ ] Python: Control Flow, Iterators and Generators (for, while, iter/next, yield)
+- [x] Python: Control Flow, Iterators and Generators (for, while, iter/next, yield) → [control-flow](01-python-tools/04_control-flow.md)
 - [ ] Python: Exceptions, Context Managers and Modules (try/except, with, files, imports)
 - [ ] Python: Decorators
 - [ ] Python: OOP

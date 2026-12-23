@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="gl-b" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#6ea8fe"/></marker>
+    <marker id="gl-o" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#f0a35e"/></marker>
+    <marker id="gl-r" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#ef6f6c"/></marker>
+  </defs>
+  <rect x="1" y="1" width="758" height="318" rx="16" fill="#232426" stroke="#3a3c40"/>
+  <text x="28" y="36" font-size="16" font-weight="600" fill="#e8e8e8">Жизненный цикл генератора: пауза и возобновление</text>
+  <text x="28" y="56" font-size="13" fill="#9a9fa6">g = count_up(2) - тело не выполняется до первого next(g), кадр замораживается на каждом yield</text>
+
+  <!-- Stage 0 -->
+  <rect x="28" y="84" width="160" height="172" rx="12" fill="#1f3350" stroke="#6ea8fe" stroke-width="1.5"/>
+  <text x="108" y="108" font-size="13.5" font-weight="600" text-anchor="middle" fill="#cfe2ff">g = count_up(2)</text>
+  <text x="108" y="128" font-size="12" text-anchor="middle" fill="#9ec5fe">создание (0 шагов)</text>
+  <rect x="42" y="144" width="132" height="52" rx="8" fill="#2c2e31" stroke="#44474c" stroke-width="1.2"/>
+  <text x="108" y="166" font-size="12" text-anchor="middle" fill="#e8e8e8">тело не запускалось</text>
+  <text x="108" y="184" font-size="12" text-anchor="middle" fill="#9a9fa6">кадр готов, n = 2</text>
+  <text x="108" y="232" font-size="12" font-weight="600" text-anchor="middle" fill="#cfe2ff">возврат: generator</text>
+
+  <line x1="190" y1="170" x2="210" y2="170" stroke="#6ea8fe" stroke-width="2" marker-end="url(#gl-b)"/>
+
+  <!-- Stage 1 -->
+  <rect x="212" y="84" width="160" height="172" rx="12" fill="#4a3320" stroke="#f0a35e" stroke-width="1.5"/>
+  <text x="292" y="108" font-size="13.5" font-weight="600" text-anchor="middle" fill="#ffe2c4">1-й next(g)</text>
+  <text x="292" y="128" font-size="12" text-anchor="middle" fill="#f5c08f">до 1-го yield</text>
+  <rect x="226" y="144" width="132" height="62" rx="8" fill="#2c2e31" stroke="#44474c" stroke-width="1.2"/>
+  <text x="292" y="164" font-size="12" text-anchor="middle" fill="#e8e8e8">i = 0 -> yield 0</text>
+  <text x="292" y="182" font-size="12" text-anchor="middle" fill="#f0a35e">ПАУЗА перед i += 1</text>
+  <text x="292" y="198" font-size="12" text-anchor="middle" fill="#9a9fa6">кадр жив: i = 0</text>
+  <text x="292" y="232" font-size="12" font-weight="600" text-anchor="middle" fill="#d5f5e3">отдаёт: 0</text>
+
+  <line x1="374" y1="170" x2="394" y2="170" stroke="#f0a35e" stroke-width="2" marker-end="url(#gl-o)"/>
+
+  <!-- Stage 2 -->
+  <rect x="396" y="84" width="160" height="172" rx="12" fill="#4a3320" stroke="#f0a35e" stroke-width="1.5"/>
+  <text x="476" y="108" font-size="13.5" font-weight="600" text-anchor="middle" fill="#ffe2c4">2-й next(g)</text>
+  <text x="476" y="128" font-size="12" text-anchor="middle" fill="#f5c08f">продолжение</text>
+  <rect x="410" y="144" width="132" height="62" rx="8" fill="#2c2e31" stroke="#44474c" stroke-width="1.2"/>
+  <text x="476" y="164" font-size="12" text-anchor="middle" fill="#e8e8e8">i += 1 -> yield 1</text>
+  <text x="476" y="182" font-size="12" text-anchor="middle" fill="#f0a35e">ПАУЗА перед i += 1</text>
+  <text x="476" y="198" font-size="12" text-anchor="middle" fill="#9a9fa6">кадр жив: i = 1</text>
+  <text x="476" y="232" font-size="12" font-weight="600" text-anchor="middle" fill="#d5f5e3">отдаёт: 1</text>
+
+  <line x1="558" y1="170" x2="578" y2="170" stroke="#ef6f6c" stroke-width="2" marker-end="url(#gl-r)"/>
+
+  <!-- Stage 3 -->
+  <rect x="580" y="84" width="152" height="172" rx="12" fill="#4a2424" stroke="#ef6f6c" stroke-width="1.5"/>
+  <text x="656" y="108" font-size="13.5" font-weight="600" text-anchor="middle" fill="#ffd0ce">3-й next(g)</text>
+  <text x="656" y="128" font-size="12" text-anchor="middle" fill="#f08a87">завершение</text>
+  <rect x="594" y="144" width="124" height="62" rx="8" fill="#2c2e31" stroke="#44474c" stroke-width="1.2"/>
+  <text x="656" y="164" font-size="12" text-anchor="middle" fill="#e8e8e8">i = 2, выход while</text>
+  <text x="656" y="182" font-size="12" text-anchor="middle" fill="#e8e8e8">конец функции</text>
+  <text x="656" y="198" font-size="12" text-anchor="middle" fill="#ef6f6c">кадр уничтожен</text>
+  <text x="656" y="232" font-size="12" font-weight="600" text-anchor="middle" fill="#ffd0ce">StopIteration</text>
+
+  <!-- Footer -->
+  <rect x="28" y="270" width="704" height="32" rx="8" fill="#2c2e31" stroke="#44474c" stroke-width="1.2"/>
+  <text x="380" y="291" font-size="12.5" text-anchor="middle" fill="#b8bcc2">После StopIteration генератор исчерпан навсегда - повторные вызовы next(g) сразу бросают StopIteration</text>
+</svg>
