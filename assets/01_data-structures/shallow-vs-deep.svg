@@ -1,0 +1,68 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 760 320" font-family="system-ui, -apple-system, 'Segoe UI', sans-serif">
+  <defs>
+    <marker id="sd-b" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#6ea8fe"/></marker>
+    <marker id="sd-r" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#ef6f6c"/></marker>
+    <marker id="sd-g" markerWidth="9" markerHeight="9" refX="7" refY="4.5" orient="auto"><path d="M0,0 L9,4.5 L0,9 z" fill="#6fcf97"/></marker>
+  </defs>
+  <rect x="1" y="1" width="758" height="318" rx="16" fill="#232426" stroke="#3a3c40"/>
+  <line x1="380" y1="24" x2="380" y2="296" stroke="#3a3c40"/>
+
+  <!-- Левая панель: shallow copy -->
+  <text x="28" y="38" font-size="15" font-weight="600" fill="#f08a87">Поверхностная копия: shallow = a[:]</text>
+  <text x="28" y="58" font-size="13" fill="#9a9fa6">внешний список новый, вложенные общие</text>
+
+  <rect x="34" y="84" width="136" height="44" rx="8" fill="#1f3350" stroke="#6ea8fe" stroke-width="1.5"/>
+  <text x="102" y="103" font-size="12" text-anchor="middle" fill="#9ec5fe">список a</text>
+  <text x="102" y="120" font-size="13" text-anchor="middle" fill="#cfe2ff">[ref 0, ref 1]</text>
+
+  <rect x="210" y="84" width="136" height="44" rx="8" fill="#4a2424" stroke="#ef6f6c" stroke-width="1.5"/>
+  <text x="278" y="103" font-size="12" text-anchor="middle" fill="#f08a87">список shallow</text>
+  <text x="278" y="120" font-size="13" text-anchor="middle" fill="#ffd0ce">[ref 0, ref 1]</text>
+
+  <g fill="none" stroke-width="1.8">
+    <path d="M74,128 C74,160 112,162 118,194" stroke="#6ea8fe" marker-end="url(#sd-b)"/>
+    <path d="M130,128 C130,162 232,160 250,194" stroke="#6ea8fe" marker-end="url(#sd-b)"/>
+    <path d="M248,128 C248,160 144,162 136,194" stroke="#ef6f6c" marker-end="url(#sd-r)"/>
+    <path d="M306,128 C306,162 276,166 270,194" stroke="#ef6f6c" marker-end="url(#sd-r)"/>
+  </g>
+
+  <rect x="64" y="196" width="124" height="40" rx="8" fill="#4a3320" stroke="#ef6f6c" stroke-width="1.5"/>
+  <text x="126" y="221" font-size="14" text-anchor="middle" fill="#ffe2c4">[1, 99]</text>
+  <rect x="214" y="196" width="104" height="40" rx="8" fill="#4a3320" stroke="#f0a35e" stroke-width="1.5"/>
+  <text x="266" y="221" font-size="14" text-anchor="middle" fill="#ffe2c4">[2]</text>
+
+  <text x="190" y="266" font-size="13" text-anchor="middle" fill="#f08a87">a[0].append(99) меняет и shallow[0]</text>
+  <text x="190" y="286" font-size="12" text-anchor="middle" fill="#b8bcc2">a[0] is shallow[0] → True</text>
+
+  <!-- Правая панель: deep copy -->
+  <text x="408" y="38" font-size="15" font-weight="600" fill="#6fcf97">Глубокая копия: copy.deepcopy(a)</text>
+  <text x="408" y="58" font-size="13" fill="#9a9fa6">скопированы и вложенные изменяемые объекты</text>
+
+  <rect x="412" y="84" width="144" height="44" rx="8" fill="#1f3350" stroke="#6ea8fe" stroke-width="1.5"/>
+  <text x="484" y="103" font-size="12" text-anchor="middle" fill="#9ec5fe">список a</text>
+  <text x="484" y="120" font-size="13" text-anchor="middle" fill="#cfe2ff">[ref 0, ref 1]</text>
+
+  <rect x="588" y="84" width="144" height="44" rx="8" fill="#1d3a2b" stroke="#6fcf97" stroke-width="1.5"/>
+  <text x="660" y="103" font-size="12" text-anchor="middle" fill="#8fdcae">список deep</text>
+  <text x="660" y="120" font-size="13" text-anchor="middle" fill="#d5f5e3">[ref 0', ref 1']</text>
+
+  <g fill="none" stroke-width="1.8">
+    <path d="M448,128 L448,194" stroke="#6ea8fe" marker-end="url(#sd-b)"/>
+    <path d="M520,128 L520,194" stroke="#6ea8fe" marker-end="url(#sd-b)"/>
+    <path d="M624,128 L624,194" stroke="#6fcf97" marker-end="url(#sd-g)"/>
+    <path d="M696,128 L696,194" stroke="#6fcf97" marker-end="url(#sd-g)"/>
+  </g>
+
+  <rect x="408" y="196" width="78" height="40" rx="8" fill="#4a3320" stroke="#f0a35e" stroke-width="1.5"/>
+  <text x="447" y="221" font-size="13" text-anchor="middle" fill="#ffe2c4">[1, 99]</text>
+  <rect x="494" y="196" width="56" height="40" rx="8" fill="#4a3320" stroke="#f0a35e" stroke-width="1.5"/>
+  <text x="522" y="221" font-size="13" text-anchor="middle" fill="#ffe2c4">[2]</text>
+
+  <rect x="590" y="196" width="68" height="40" rx="8" fill="#1d3a2b" stroke="#6fcf97" stroke-width="1.5"/>
+  <text x="624" y="221" font-size="13" text-anchor="middle" fill="#d5f5e3">[1]</text>
+  <rect x="668" y="196" width="56" height="40" rx="8" fill="#1d3a2b" stroke="#6fcf97" stroke-width="1.5"/>
+  <text x="696" y="221" font-size="13" text-anchor="middle" fill="#d5f5e3">[2]</text>
+
+  <text x="570" y="266" font-size="13" text-anchor="middle" fill="#6fcf97">a[0].append(99) не затрагивает deep</text>
+  <text x="570" y="286" font-size="12" text-anchor="middle" fill="#b8bcc2">a[0] is deep[0] → False</text>
+</svg>

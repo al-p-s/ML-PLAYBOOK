@@ -41,7 +41,8 @@
     <text x="380" y="195">list [1, 2]</text>
     <text x="510" y="195">float 3.14</text>
   </g>
-  <text x="590" y="195" font-size="12" fill="#9a9fa6">объекты разного размера</text>
+  <text x="582" y="187" font-size="12" fill="#9a9fa6">объекты разного</text>
+  <text x="582" y="203" font-size="12" fill="#9a9fa6">размера</text>
 
   <line x1="32" y1="238" x2="728" y2="238" stroke="#3a3c40"/>
 

@@ -34,10 +34,10 @@
 
   <!-- поиск bird: 2 -> 3 -> 4 -->
   <g fill="none" stroke-width="2">
-    <path d="M208,116 Q242,76 276,116" stroke="#6ea8fe" marker-end="url(#hb)"/>
-    <path d="M276,116 Q310,76 344,116" stroke="#6ea8fe" marker-end="url(#hb)"/>
+    <path d="M208,118 Q242,88 274,116" stroke="#6ea8fe" marker-end="url(#hb)"/>
+    <path d="M276,118 Q310,88 342,116" stroke="#6ea8fe" marker-end="url(#hb)"/>
   </g>
-  <text x="276" y="80" font-size="12" text-anchor="middle" fill="#9ec5fe">ищем bird (хеш → ячейка 2): чужой, чужой…</text>
+  <text x="276" y="78" font-size="12" text-anchor="middle" fill="#9ec5fe">ищем bird (хеш → ячейка 2): чужой, чужой…</text>
   <text x="344" y="194" font-size="12" text-anchor="middle" fill="#6fcf97">пусто → стоп, ключа нет</text>
 
   <!-- вставка dog: проба 2 -> 3 -->
