@@ -21,7 +21,7 @@ Project files to read at the start of every chat:
 
 At the start of each chat, read `00-roadmap.md` and `progress.md`. Take the topic from my first message. If the topic is not in the roadmap, say so and suggest which section it belongs to. Use `progress.md` to calibrate depth and skip basics I already know. When referencing a previous example or concept from earlier chats, show the example in full rather than assuming I remember it.
 
-**Scope of this skill:** study and practice ONLY. Do NOT write the final playbook chapter in this chat - chapter writing and formatting are handled separately in a fresh chat using the `ml-writer` skill.
+**Scope of this skill:** study and practice ONLY. Do NOT write the final playbook chapter while in `ml-tutor` mode - chapter writing and formatting are handled by the `ml-writer` skill (either in a fresh chat or by switching to `ml-writer` after ending the study session).
 
 ## Currency of information
 
